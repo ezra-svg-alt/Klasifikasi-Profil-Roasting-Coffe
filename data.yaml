@@ -1,0 +1,12 @@
+train: C:/Ezra/Kuliah/coba/Coffee Seed Detection.v5i.yolov8/train/images
+val: C:/Ezra/Kuliah/coba/Coffee Seed Detection.v5i.yolov8/valid/images
+test: C:/Ezra/Kuliah/coba/Coffee Seed Detection.v5i.yolov8/test/images
+nc: 4
+names: ['Dark', 'Green', 'Light', 'Medium']
+
+roboflow:
+  workspace: sistemas-operativos
+  project: coffee-seed-detection
+  version: 5
+  license: MIT
+  url: https://universe.roboflow.com/sistemas-operativos/coffee-seed-detection/dataset/5
